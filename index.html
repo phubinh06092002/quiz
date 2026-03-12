@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="main-quiz welcome-quiz active">
+            <h1 class="title-quiz">Quiz Game!</h1>
+            <p class="description">test your knowledge with these fun questions!</p>
+            <button class="start-button">Start Quiz</button>
+        </div>
+
+        <div class="main-quiz  question-section">
+            <h2 class="question">Question 1</h2>
+            <div class="question-info">
+                <p class="numofquestions">Question <span class="current-question">1</span> of <span class="total-questions">5</span></p>
+                <p class="score">score: <span class="current-score">0</span></p>
+            </div>
+            <div class="answers-container">
+                <!-- Answer buttons will be dynamically added here -->
+            </div>
+            <div class="progress">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+
+        <div class="main-quiz  finish-quiz">
+            <h1 class="quiz-result">Quiz Results</h1>
+            <div class="contain-results">
+                <p class="final-score">Your final score is: <span class="final-score-number">0</span> out of <span class="total-questions">5</span></p>
+                <h2 class="final-message">Good Effect! Keep learning!</h2>
+            </div>
+            <div>
+                <button class="restart-button">Restart Quiz</button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
